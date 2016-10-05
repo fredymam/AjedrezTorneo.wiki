@@ -13,7 +13,7 @@ Pese a su sencillez inicial, el sistema se complica por la necesidad de que el p
 **Oponente compatible:** que nadie sea enfrentado más de una vez contra el mismo oponente.
 **Alternancia de colores:** que todos, en la medida posible, vayan alternando las blancas y las negras.
 **Igualación de colores:** que reciban el mismo número de veces las blancas y negras.
-**Compensación de flotantes:** que se compensen los pareos contra oponentes de diferente puntuación (se denomina flotante);
+**Compensación de flotantes:** que se compensen los pareos contra oponentes de diferente puntuación (se denomina flotante).
 **Orden de fuerza:** que las parejas formadas en un grupo de puntuación respeten el orden de fuerza, en la medida posible;
 
 fuente: wiki
